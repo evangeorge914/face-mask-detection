@@ -1,0 +1,7 @@
+`requirements.txt`
+
+```txt
+tensorflow
+opencv-python
+numpy
+scikit-learn
